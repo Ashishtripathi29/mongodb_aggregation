@@ -1,0 +1,24 @@
+{
+  "name": "mongodb_aggregation",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "nodemon src/app.js",
+    "seed": "node src/seed.js",
+    "seed:students": "node src/seedStudents.js",
+    "seed:marksheets": "node src/seedMarksheets.js",
+    "verify": "node src/verify.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.2",
+    "nodemon": "^3.1.11"
+  }
+}
