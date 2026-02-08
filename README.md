@@ -26,6 +26,13 @@ In this Branch we will try to understand aggregation, how it work
     ```bash
     npm start
     ```
+4. Open a new terminal and run the seed files to populate data:
+        ```bash
+        node src/seed.js
+        node src/seedMarksheets.js
+        node src/seedStudents.js
+        ```
 
-4. Open the provided URL in your browser, modify the code, and observe the response
+
+5. Open the provided URL in your browser, modify the code, and observe the response
 
